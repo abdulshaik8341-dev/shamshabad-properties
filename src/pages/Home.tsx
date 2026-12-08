@@ -87,16 +87,22 @@ const locationHighlights = [
     icon: Plane,
     title: 'Rajiv Gandhi International Airport',
     desc: 'India\'s busiest airport by passenger growth — 3 to 25 minutes from our ventures.',
+    image: '/location-airport.jpg',
+    alt: 'Rajiv Gandhi International Airport near Shamshabad real estate open plots',
   },
   {
     icon: Route,
     title: 'Outer Ring Road',
     desc: 'Seamless 30-minute connectivity to HITEC City, Financial District and Gachibowli.',
+    image: '/location-orr.jpg',
+    alt: 'Outer Ring Road (ORR) expressway connectivity to Shamshabad open plots',
   },
   {
     icon: Factory,
     title: 'Pharma City & SEZs',
     desc: 'The world\'s largest pharma cluster and multiple SEZs drive workforce demand and rentals.',
+    image: '/location-pharma.jpg',
+    alt: 'Hyderabad Pharma City and SEZ growth corridor near Shamshabad plots',
   },
 ];
 
@@ -377,16 +383,29 @@ export default function Home() {
           <div className="mt-14 grid md:grid-cols-3 gap-6">
             {locationHighlights.map((item, i) => (
               <ScrollReveal key={item.title} delay={i * 120}>
-                <div className="h-full rounded-2xl bg-emerald-mid/40 backdrop-blur-sm p-8 ring-1 ring-gold/20 transition-all hover:bg-emerald-mid/60 hover:ring-gold/40">
-                  <div className="flex h-16 w-16 items-center justify-center rounded-full bg-gold/20 text-gold">
-                    <item.icon className="h-8 w-8" />
+                <div className="group h-full overflow-hidden rounded-2xl bg-emerald-mid/40 backdrop-blur-sm ring-1 ring-gold/20 transition-all duration-500 hover:bg-emerald-mid/60 hover:ring-gold/40 hover:-translate-y-1">
+                  <div className="relative h-48 w-full overflow-hidden">
+                    <img
+                      width="1280"
+                      height="720"
+                      loading="lazy"
+                      src={item.image}
+                      alt={item.alt}
+                      className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-emerald/90 via-transparent to-transparent opacity-85" />
+                    <div className="absolute bottom-4 left-4 flex h-11 w-11 items-center justify-center rounded-xl bg-gold text-emerald shadow-lg">
+                      <item.icon className="h-5 w-5" />
+                    </div>
                   </div>
-                  <h3 className="mt-5 font-serif text-xl font-bold text-ivory">
-                    {item.title}
-                  </h3>
-                  <p className="mt-3 text-sm leading-relaxed text-ivory/70">
-                    {item.desc}
-                  </p>
+                  <div className="p-7">
+                    <h3 className="font-serif text-xl font-bold text-ivory">
+                      {item.title}
+                    </h3>
+                    <p className="mt-3 text-sm leading-relaxed text-ivory/70">
+                      {item.desc}
+                    </p>
+                  </div>
                 </div>
               </ScrollReveal>
             ))}
