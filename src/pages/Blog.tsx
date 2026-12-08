@@ -77,6 +77,26 @@ export default function Blog() {
             </div>
           </div>
         </section>
+      ) : posts.length === 0 ? (
+        <section className="py-20 lg:py-28">
+          <div className="mx-auto max-w-2xl px-4 sm:px-6 lg:px-8 text-center">
+            <ScrollReveal>
+              <h2 className="font-serif text-3xl font-bold text-emerald">
+                Articles Coming Soon
+              </h2>
+              <div className="gold-divider mx-auto mt-4" />
+              <p className="mt-5 text-ink-mid leading-relaxed">
+                We are preparing fresh market insights, buying guides, and
+                infrastructure updates for Shamshabad. Check back soon or explore
+                our HMDA &amp; DTCP approved ventures in the meantime.
+              </p>
+              <Link to="/ventures" className="mt-8 btn-primary inline-flex">
+                Explore Ventures
+                <ArrowRight className="h-4 w-4" />
+              </Link>
+            </ScrollReveal>
+          </div>
+        </section>
       ) : (
         <>
           {/* Featured post */}

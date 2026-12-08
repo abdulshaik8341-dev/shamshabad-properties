@@ -1,7 +1,6 @@
 import { createClient } from '@sanity/client';
 import { createImageUrlBuilder, type SanityImageSource } from '@sanity/image-url';
 import type { PortableTextBlock } from '@portabletext/react';
-import { blogPosts, getPostBySlug } from '@/data/blog';
 
 export const sanityConfig = {
   projectId: import.meta.env.VITE_SANITY_PROJECT_ID || '1qa8sbog',
@@ -36,7 +35,7 @@ export interface UnifiedBlogPost {
   readTime: string;
   body: PortableTextBlock[] | string[];
   seo?: BlogSEO;
-  source: 'sanity' | 'local';
+  source: 'sanity';
 }
 
 interface RawSanityPost {
@@ -116,37 +115,16 @@ function mapSanityPost(raw: RawSanityPost): UnifiedBlogPost | null {
   };
 }
 
-function mapLocalPosts(): UnifiedBlogPost[] {
-  return blogPosts.map((post) => ({
-    slug: post.slug,
-    title: post.title,
-    excerpt: post.excerpt,
-    category: post.category,
-    date: post.date,
-    author: post.author,
-    image: post.image,
-    imageAlt: `${post.title} - Shamshabad Real Estate`,
-    readTime: post.readTime,
-    body: post.content,
-    source: 'local',
-  }));
-}
-
 export async function fetchBlogPosts(): Promise<UnifiedBlogPost[]> {
   try {
     const rawPosts = await sanityClient.fetch<RawSanityPost[]>(POSTS_QUERY);
-    const mapped = (rawPosts || [])
+    return (rawPosts || [])
       .map(mapSanityPost)
       .filter((p): p is UnifiedBlogPost => p !== null);
-
-    if (mapped.length > 0) {
-      return mapped;
-    }
   } catch (err) {
-    console.warn('Could not fetch blog posts from Sanity, using local fallback:', err);
+    console.warn('Could not fetch blog posts from Sanity:', err);
+    return [];
   }
-
-  return mapLocalPosts();
 }
 
 export async function fetchBlogPostBySlug(
@@ -168,47 +146,9 @@ export async function fetchBlogPostBySlug(
       }
     }
 
-    const localPost = getPostBySlug(slug);
-    if (localPost) {
-      const mappedLocal: UnifiedBlogPost = {
-        slug: localPost.slug,
-        title: localPost.title,
-        excerpt: localPost.excerpt,
-        category: localPost.category,
-        date: localPost.date,
-        author: localPost.author,
-        image: localPost.image,
-        imageAlt: `${localPost.title} - Shamshabad Real Estate`,
-        readTime: localPost.readTime,
-        body: localPost.content,
-        source: 'local',
-      };
-      return {
-        post: mappedLocal,
-        related: allPosts.filter((p) => p.slug !== mappedLocal.slug).slice(0, 3),
-      };
-    }
-
     return { post: null, related: [] };
-  } catch {
-    const localPost = getPostBySlug(slug);
-    if (!localPost) return { post: null, related: [] };
-    const localAll = mapLocalPosts();
-    return {
-      post: {
-        slug: localPost.slug,
-        title: localPost.title,
-        excerpt: localPost.excerpt,
-        category: localPost.category,
-        date: localPost.date,
-        author: localPost.author,
-        image: localPost.image,
-        imageAlt: `${localPost.title} - Shamshabad Real Estate`,
-        readTime: localPost.readTime,
-        body: localPost.content,
-        source: 'local',
-      },
-      related: localAll.filter((p) => p.slug !== localPost.slug).slice(0, 3),
-    };
+  } catch (err) {
+    console.warn('Could not fetch blog post from Sanity:', err);
+    return { post: null, related: [] };
   }
 }
