@@ -129,9 +129,11 @@ const testimonials = [
 
 export default function Home() {
   useSEO({
-    title: `Premium Plots & Open Lands in Hyderabad`,
-    description: `Discover premium HMDA & DTCP approved plots in Shamshabad, Hyderabad. Explore open lands, ready-to-move ventures.`,
+    title: `Plots for Sale in Shamshabad, Hyderabad | HMDA & DTCP Open Plots`,
+    description: `Buy HMDA & DTCP approved open plots for sale in Shamshabad, Hyderabad. Explore 11 gated ventures near RGIA Airport, ORR & Pharma City with clear titles and best land rates.`,
     canonicalUrl: `https://www.shamshabadrealestate.in/`,
+    keywords: `plots for sale in Shamshabad, open plots in Shamshabad, HMDA plots Shamshabad, DTCP plots Shamshabad, Shamshabad land rates, villa plots Hyderabad`,
+    ogImage: `https://www.shamshabadrealestate.in/park-city-1.jpg`,
   });
 
   const [currentSlide, setCurrentSlide] = useState(0);

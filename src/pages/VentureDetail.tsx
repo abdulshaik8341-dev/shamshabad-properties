@@ -23,9 +23,17 @@ export default function VentureDetail() {
   const venture = slug ? getVentureBySlug(slug) : undefined;
 
   useSEO({
-    title: venture ? `${venture.name} | Plots in ${venture.location}` : 'Venture Not Found',
-    description: venture ? (venture.tagline || `Discover ${venture.name}, offering premium ${venture.plotSizes} in ${venture.location}.`) : 'This venture does not exist.',
+    title: venture
+      ? `${venture.name} | ${venture.approval} Plots in ${venture.location}`
+      : 'Venture Not Found',
+    description: venture
+      ? `${venture.name} in ${venture.location} — ${venture.approval} residential open plots (${venture.plotSizes}, ${venture.totalPlots}). ${venture.tagline}.`
+      : 'This venture does not exist.',
     canonicalUrl: venture ? `https://www.shamshabadrealestate.in/ventures/${venture.slug}` : undefined,
+    keywords: venture
+      ? `${venture.name}, plots in ${venture.location}, ${venture.approval} plots Shamshabad, open plots for sale in Shamshabad`
+      : undefined,
+    ogImage: venture ? `https://www.shamshabadrealestate.in${venture.image}` : undefined,
   });
 
   const [activeImage, setActiveImage] = useState(0);
