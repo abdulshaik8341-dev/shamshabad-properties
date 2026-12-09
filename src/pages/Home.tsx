@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { useState, useEffect } from 'react';
 import {
   ArrowRight,
-  MapPin,
   ShieldCheck,
   Trees,
   TrendingUp,
@@ -385,7 +384,7 @@ export default function Home() {
           <div className="mt-14 grid md:grid-cols-3 gap-6">
             {locationHighlights.map((item, i) => (
               <ScrollReveal key={item.title} delay={i * 120}>
-                <div className="group h-full overflow-hidden rounded-2xl bg-emerald-mid/40 backdrop-blur-sm ring-1 ring-gold/20 transition-all duration-500 hover:bg-emerald-mid/60 hover:ring-gold/40 hover:-translate-y-1">
+                <div className="group h-full overflow-hidden rounded-2xl bg-emerald-mid/60 ring-1 ring-gold/20 transition-all duration-500 hover:bg-emerald-mid/80 hover:ring-gold/40 hover:-translate-y-1">
                   <div className="relative h-48 w-full overflow-hidden">
                     <img
                       width="1280"

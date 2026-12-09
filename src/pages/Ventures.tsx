@@ -1,6 +1,6 @@
 import { useSEO } from '@/hooks/useSEO';
 import { Link } from 'react-router-dom';
-import { MapPin, ArrowRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import ScrollReveal from '@/components/ScrollReveal';
 import VentureCard from '@/components/VentureCard';
 import { ventures } from '@/data/ventures';

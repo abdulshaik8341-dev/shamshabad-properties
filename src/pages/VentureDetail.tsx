@@ -1,5 +1,5 @@
 import { useSEO } from '@/hooks/useSEO';
-import { useParams, Link, Navigate } from 'react-router-dom';
+import { useParams, Link } from 'react-router-dom';
 import { useState, useEffect, useCallback } from 'react';
 import {
   MapPin,
@@ -9,7 +9,7 @@ import {
   ArrowLeft,
   Building2,
   Ruler,
-  Tag,
+
   Layers,
   Phone,
   ChevronRight,

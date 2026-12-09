@@ -23,7 +23,7 @@ import {
   Clock,
   PhoneCall,
   ClipboardList,
-  PenLine,
+
   KeyRound,
 } from 'lucide-react';
 import SectionHeading from '@/components/SectionHeading';
@@ -311,7 +311,7 @@ export default function Services() {
           <div className="mt-16 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {supportServices.map((s, i) => (
               <ScrollReveal key={s.title} delay={i * 80}>
-                <div className="group h-full overflow-hidden rounded-2xl bg-white/5 border border-gold/10 backdrop-blur-sm shadow-xl transition-all duration-500 hover:bg-white/10 hover:border-gold/30 hover:-translate-y-2">
+                <div className="group h-full overflow-hidden rounded-2xl bg-white/10 border border-gold/10 shadow-xl transition-all duration-500 hover:bg-white/15 hover:border-gold/30 hover:-translate-y-2">
                   {'image' in s && s.image && (
                     <div className="h-48 overflow-hidden relative">
                       <img

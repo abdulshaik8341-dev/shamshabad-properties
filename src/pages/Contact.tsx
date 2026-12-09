@@ -136,10 +136,10 @@ export default function Contact() {
                   </div>
                   <h3 className="font-serif text-xl font-bold text-ivory mb-2">{c.title}</h3>
                   {c.lines.map((line) => (
-                    'href' in line ? (
+                    'href' in line && typeof line.href === 'string' ? (
                       <a 
                         key={line.text} 
-                        href={(line as any).href} 
+                        href={line.href} 
                         className="block mt-1 text-sm text-ivory/80 hover:text-gold transition-colors font-medium"
                       >
                         {line.text}
