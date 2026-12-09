@@ -89,10 +89,10 @@ function buildRouteHtml({ route, title, description, keywords, ogImage, bodyHtml
     `<meta name="twitter:image" content="${escapeHtml(fullOgImage)}" />`,
   );
 
-  // Replace body inside <div id="root">...</div>
+  // Replace body inside <div id="root">...</body>
   html = html.replace(
-    /<div id="root">[\s\S]*?<\/div>\s*<script type="module"/i,
-    `<div id="root">${bodyHtml}</div>\n    <script type="module"`,
+    /<div id="root">[\s\S]*?<\/body>/i,
+    `<div id="root"><div id="seo-fallback">${bodyHtml}</div></div>\n  </body>`,
   );
 
   const outDir = path.join(distDir, route.replace(/^\//, ''));
