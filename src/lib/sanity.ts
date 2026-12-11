@@ -115,9 +115,28 @@ function mapSanityPost(raw: RawSanityPost): UnifiedBlogPost | null {
   };
 }
 
+async function querySanity<T>(groq: string, params?: Record<string, string>): Promise<T> {
+  if (typeof window !== 'undefined') {
+    try {
+      const url = params?.slug
+        ? `/api/blog?slug=${encodeURIComponent(params.slug)}`
+        : '/api/blog';
+      const resp = await fetch(url);
+      if (resp.ok) {
+        const json = (await resp.json()) as { result: T };
+        return json.result;
+      }
+    } catch {
+      // Fallback to direct Sanity client (e.g., local Vite dev without Vercel functions)
+    }
+  }
+
+  return sanityClient.fetch<T>(groq, params ?? {});
+}
+
 export async function fetchBlogPosts(): Promise<UnifiedBlogPost[]> {
   try {
-    const rawPosts = await sanityClient.fetch<RawSanityPost[]>(POSTS_QUERY);
+    const rawPosts = await querySanity<RawSanityPost[]>(POSTS_QUERY);
     return (rawPosts || [])
       .map(mapSanityPost)
       .filter((p): p is UnifiedBlogPost => p !== null);
@@ -132,7 +151,7 @@ export async function fetchBlogPostBySlug(
 ): Promise<{ post: UnifiedBlogPost | null; related: UnifiedBlogPost[] }> {
   try {
     const [rawPost, allPosts] = await Promise.all([
-      sanityClient.fetch<RawSanityPost | null>(SINGLE_POST_QUERY, { slug }),
+      querySanity<RawSanityPost | null>(SINGLE_POST_QUERY, { slug }),
       fetchBlogPosts(),
     ]);
 

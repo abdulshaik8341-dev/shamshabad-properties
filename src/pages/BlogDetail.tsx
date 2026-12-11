@@ -8,6 +8,11 @@ import { fetchBlogPostBySlug, urlFor, type UnifiedBlogPost } from '@/lib/sanity'
 
 const portableTextComponents: PortableTextComponents = {
   block: {
+    h1: ({ children }) => (
+      <h2 className="font-serif text-3xl lg:text-4xl font-bold text-emerald mt-8 mb-4">
+        {children}
+      </h2>
+    ),
     h2: ({ children }) => (
       <h2 className="font-serif text-2xl lg:text-3xl font-bold text-emerald mt-8 mb-3">
         {children}
