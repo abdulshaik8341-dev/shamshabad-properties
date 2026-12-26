@@ -48,12 +48,24 @@ const portableTextComponents: PortableTextComponents = {
   marks: {
     link: ({ children, value }) => {
       const href = value?.href || '#';
+      const internalPrefixMatch = href.match(/^https?:\/\/(?:www\.)?shamshabadrealestate\.in(\/.*)?$/i);
+      if (href.startsWith('/') || internalPrefixMatch) {
+        const to = internalPrefixMatch ? internalPrefixMatch[1] || '/' : href;
+        return (
+          <Link
+            to={to}
+            className="text-gold font-medium underline hover:text-emerald transition-colors"
+          >
+            {children}
+          </Link>
+        );
+      }
       const isExternal = href.startsWith('http');
       return (
         <a
           href={href}
           target={isExternal ? '_blank' : undefined}
-          rel={isExternal ? 'noopener noreferrer' : undefined}
+          rel={isExternal ? 'noopener' : undefined}
           className="text-gold font-medium underline hover:text-emerald transition-colors"
         >
           {children}
