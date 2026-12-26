@@ -29,7 +29,7 @@ const stats = [
 
 const heroSlides = [
   {
-    title: 'Premium HMDA Approved Open Plots in ',
+    title: 'Shamshabad Real Estate — HMDA & DTCP Open Plots in ',
     highlight: 'Shamshabad',
     subtitle:
       'HMDA & DTCP approved premium plotted developments in the fastest-growing real estate corridor of South Hyderabad — near ORR, International Airport & Electronic SEZ.',
@@ -126,6 +126,25 @@ const testimonials = [
   },
 ];
 
+const homeFaqs = [
+  {
+    q: 'What types of properties does Shamshabad Real Estate offer?',
+    a: 'We specialise in HMDA and DTCP approved open residential plots, gated community layouts, resale plots, and investment properties across Shamshabad, Gandiguda, Narkhuda, Cherlaguda, Jukal, and nearby South Hyderabad growth corridors.',
+  },
+  {
+    q: 'Are your ventures HMDA or DTCP approved?',
+    a: 'Yes. Every venture in our 11-project portfolio carries either HMDA or DTCP layout approval, such as Moghul Gardens, Grand Ville, Park City, Green City, and Indica Homes (HMDA), as well as Amity Park, GPR Millinium Medows, and RK Township (DTCP).',
+  },
+  {
+    q: 'How can I verify plot documents before buying in Shamshabad?',
+    a: 'Before booking, our team helps you verify the HMDA or DTCP layout approval copy, clear title and link documents, and Encumbrance Certificate (EC), and we welcome independent verification by your property lawyer.',
+  },
+  {
+    q: 'Do you arrange free site visits for buyers and NRIs?',
+    a: 'Yes. We provide complimentary guided site visits to any of our Shamshabad ventures, as well as live video walkthroughs and power-of-attorney guidance for NRI buyers.',
+  },
+];
+
 export default function Home() {
   useSEO({
     title: `Plots for Sale in Shamshabad, Hyderabad | HMDA & DTCP Open Plots`,
@@ -179,10 +198,17 @@ export default function Home() {
               >
                 {heroSlides.map((s, i) => (
                   <div key={i} className="w-full shrink-0 pr-2">
-                    <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] text-ivory">
-                      {s.title}
-                      <span className="text-gold">{s.highlight}</span>
-                    </h1>
+                    {i === 0 ? (
+                      <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] text-ivory">
+                        {s.title}
+                        <span className="text-gold">{s.highlight}</span>
+                      </h1>
+                    ) : (
+                      <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] text-ivory">
+                        {s.title}
+                        <span className="text-gold">{s.highlight}</span>
+                      </h2>
+                    )}
                     <p className="mt-6 text-lg leading-relaxed text-ivory/80 max-w-xl min-h-[120px]">
                       {s.subtitle}
                     </p>
@@ -441,6 +467,32 @@ export default function Home() {
                   </div>
                 </div>
               </ScrollReveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Frequently Asked Questions */}
+      <section className="py-20 lg:py-24 bg-white">
+        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <SectionHeading
+            eyebrow="FAQs"
+            title="Frequently Asked Questions"
+            subtitle="Clear answers about buying HMDA & DTCP approved open plots in Shamshabad."
+          />
+          <div className="mt-12 space-y-5">
+            {homeFaqs.map((faq) => (
+              <div
+                key={faq.q}
+                className="rounded-2xl bg-cream/60 p-6 ring-1 ring-emerald/10"
+              >
+                <h3 className="font-serif text-lg font-bold text-emerald">
+                  {faq.q}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-ink-mid">
+                  {faq.a}
+                </p>
+              </div>
             ))}
           </div>
         </div>

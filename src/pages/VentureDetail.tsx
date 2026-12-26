@@ -106,7 +106,7 @@ export default function VentureDetail() {
               {venture.approval}
             </span>
             <h1 className="mt-4 font-serif text-4xl lg:text-5xl font-bold text-ivory leading-tight">
-              {venture.name}
+              {venture.name} — {venture.location}
             </h1>
             <p className="mt-3 flex items-center gap-2 text-lg text-gold-light">
               <MapPin className="h-5 w-5" />
@@ -154,7 +154,7 @@ export default function VentureDetail() {
               <div>
                 <p className="eyebrow mb-3">About the Venture</p>
                 <h2 className="font-serif text-3xl font-bold text-emerald leading-tight">
-                  {venture.name}
+                  {venture.name} — {venture.location}
                 </h2>
                 <div className="gold-divider mt-5" />
                 {venture.about.map((para, i) => (
@@ -307,6 +307,79 @@ export default function VentureDetail() {
                 />
               </div>
             </ScrollReveal>
+          </div>
+        </div>
+      </section>
+
+      {/* Documents & Approval Verification */}
+      <section className="py-16 bg-white border-t border-cream">
+        <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+          <ScrollReveal>
+            <p className="eyebrow mb-3">Due Diligence</p>
+            <h2 className="font-serif text-3xl font-bold text-emerald">
+              Documents &amp; Approval Verification for {venture.name}
+            </h2>
+            <div className="gold-divider mt-4" />
+            <p className="mt-5 text-ink-mid leading-relaxed">
+              {venture.name} in {venture.location} is listed as a{' '}
+              <strong>{venture.approval}</strong> residential plotting venture. Before
+              booking any plot, we provide copies of the layout approval, link documents,
+              title flow, and Encumbrance Certificate (EC) so you or your independent
+              property lawyer can verify every record. Learn more about our{' '}
+              <Link to="/services" className="text-gold font-semibold hover:underline">
+                legal verification and registration services
+              </Link>{' '}
+              or return to{' '}
+              <Link to="/" className="text-gold font-semibold hover:underline">
+                Shamshabad Real Estate
+              </Link>{' '}
+              to compare all 11 ventures.
+            </p>
+          </ScrollReveal>
+        </div>
+      </section>
+
+      {/* Venture FAQs */}
+      <section className="py-16 bg-cream/60 border-t border-cream">
+        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <h2 className="font-serif text-3xl font-bold text-emerald text-center">
+            Frequently Asked Questions — {venture.name}
+          </h2>
+          <div className="gold-divider mt-4 mx-auto mb-10" />
+          <div className="space-y-4">
+            <div className="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-emerald/5">
+              <h3 className="font-serif text-lg font-bold text-emerald">
+                Where is {venture.name} located?
+              </h3>
+              <p className="mt-2 text-sm text-ink-mid leading-relaxed">
+                {venture.name} is located in {venture.location}, offering connectivity to
+                the Shamshabad growth corridor and key landmarks listed in the Location
+                Advantages section above.
+              </p>
+            </div>
+            <div className="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-emerald/5">
+              <h3 className="font-serif text-lg font-bold text-emerald">
+                What is the approval status and plot size in {venture.name}?
+              </h3>
+              <p className="mt-2 text-sm text-ink-mid leading-relaxed">
+                {venture.name} carries <strong>{venture.approval}</strong> status with{' '}
+                <strong>{venture.totalPlots}</strong> and plot sizes of{' '}
+                <strong>{venture.plotSizes}</strong> ({venture.status}).
+              </p>
+            </div>
+            <div className="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-emerald/5">
+              <h3 className="font-serif text-lg font-bold text-emerald">
+                How can I schedule a site visit or verify documents for {venture.name}?
+              </h3>
+              <p className="mt-2 text-sm text-ink-mid leading-relaxed">
+                You can{' '}
+                <Link to="/contact" className="text-gold font-semibold hover:underline">
+                  contact our team
+                </Link>{' '}
+                to book a complimentary guided site visit and review the layout plan
+                and title documents in person.
+              </p>
+            </div>
           </div>
         </div>
       </section>

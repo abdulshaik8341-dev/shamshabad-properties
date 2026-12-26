@@ -394,7 +394,7 @@ export const ventures: Venture[] = [
     ],
     tagline: 'Meadow-inspired living in the heart of Narkhuda',
     about: [
-      'GPR Millinium Medows is a DTCP-approved boutique layout in Narkhuda, inspired by open meadow landscapes. The 90-plot development features wide, grassy setbacks, a central meadow park and meandering walking paths that give the community an open, breathable feel uncommon in the corridor.',
+      'GPR Millinium Medows (also searched as GPR Millennium Meadows) is a DTCP-approved boutique layout in Narkhuda, inspired by open meadow landscapes. The 90-plot development features wide, grassy setbacks, a central meadow park and meandering walking paths that give the community an open, breathable feel uncommon in the corridor.',
       'Located in the heart of Narkhuda — one of South Hyderabad\'s most actively traded real estate markets — GPR Millinium Medows sits close to the proposed Metro extension, existing bus depot and the Srisailam Highway, offering both lifestyle and investment merit.',
     ],
     highlights: [
