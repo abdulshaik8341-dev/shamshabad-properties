@@ -150,7 +150,7 @@ export default function Home() {
     title: `Plots for Sale in Shamshabad, Hyderabad | HMDA & DTCP Open Plots`,
     description: `Buy HMDA & DTCP approved open plots for sale in Shamshabad, Hyderabad. Explore 11 gated ventures near RGIA Airport, ORR & Pharma City with clear titles and best land rates.`,
     canonicalUrl: `https://www.shamshabadrealestate.in/`,
-    keywords: `plots for sale in Shamshabad, open plots in Shamshabad, property for sale in Shamshabad, properties for sale in Shamshabad, commercial property for sale in Shamshabad, HMDA plots Shamshabad, DTCP plots Shamshabad, Shamshabad land rates`,
+    keywords: `plots for sale in Shamshabad, open plots in shamshabad, open plots for sale in shamshabad, plot for sale in shamshabad hyderabad, hmda open plots in shamshabad, property for sale in shamshabad, properties for sale in shamshabad, commercial property for sale in shamshabad, Shamshabad land rates`,
     ogImage: `https://www.shamshabadrealestate.in/park-city-1.jpg`,
   });
 
@@ -299,7 +299,7 @@ export default function Home() {
                 </h2>
                 <div className="gold-divider mt-5" />
                 <p className="mt-5 text-ink-mid leading-relaxed">
-                  Looking to buy or sell a plot in Shamshabad? Shamshabad
+                  Looking for a plot for sale in Shamshabad Hyderabad? Shamshabad
                   Real Estate is your trusted real estate partner, helping
                   buyers and sellers connect with the right opportunities
                   across Shamshabad, Tukkuguda, Maheshwaram, Mansanpally,
@@ -330,7 +330,7 @@ export default function Home() {
           <SectionHeading
             eyebrow="Our Portfolio"
             title="Featured Ventures"
-            subtitle="Explore our portfolio of premium residential plot ventures across the Shamshabad corridor. Each layout is HMDA or DTCP approved with clear titles and complete civic amenities."
+            subtitle="Explore our portfolio of HMDA open plots in Shamshabad and DTCP approved residential ventures across the corridor, each with clear titles and complete civic amenities."
           />
           <div className="mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
             {ventures.slice(0, 6).map((v, i) => (
