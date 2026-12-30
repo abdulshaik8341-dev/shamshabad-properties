@@ -8,8 +8,9 @@ import { fetchBlogPosts, type UnifiedBlogPost } from '@/lib/sanity';
 export default function Blog() {
   useSEO({
     title: `Real Estate Blog`,
-    description: `Read the latest news, investment tips, and market insights for real estate in Shamshabad and Hyderabad.`,
+    description: `Read the latest news, investment tips, and market insights from Shamshabad Real Estate for open plots in Shamshabad and Hyderabad.`,
     canonicalUrl: `https://www.shamshabadrealestate.in/blog`,
+    keywords: `Shamshabad Real Estate, Shamshabad real estate blog, open plots in Shamshabad`,
   });
 
   const [posts, setPosts] = useState<UnifiedBlogPost[]>([]);
@@ -57,8 +58,8 @@ export default function Blog() {
             <div className="gold-divider mt-5" />
             <p className="mt-6 text-lg text-ivory/80 max-w-2xl leading-relaxed">
               Market trends, buying guides, infrastructure updates and
-              investment tips — everything you need to make an informed
-              decision in the Shamshabad corridor.
+              investment tips from Shamshabad Real Estate — everything you need
+              to make an informed decision in the Shamshabad corridor.
             </p>
           </ScrollReveal>
         </div>

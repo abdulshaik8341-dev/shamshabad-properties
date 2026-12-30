@@ -54,6 +54,7 @@ export default function Contact() {
     title: `Contact Us`,
     description: `Get in touch with Shamshabad Real Estate for inquiries about premium plots, open lands, and investment opportunities in Hyderabad.`,
     canonicalUrl: `https://www.shamshabadrealestate.in/contact`,
+    keywords: `Shamshabad Real Estate, contact Shamshabad Real Estate, Shamshabad plots`,
   });
 
   const [status, setStatus] = useState<FormStatus>('idle');
@@ -117,7 +118,7 @@ export default function Contact() {
             </h1>
             <div className="gold-divider mt-8 mb-6" />
             <p className="text-lg lg:text-xl text-ivory/90 max-w-2xl leading-relaxed font-light drop-shadow-md">
-              Schedule a free site visit, request venture details, or talk to
+              Schedule a free site visit with Shamshabad Real Estate, request venture details, or talk to
               our team about your budget and goals. We respond within 24 hours.
             </p>
           </ScrollReveal>
