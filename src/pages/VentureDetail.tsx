@@ -31,7 +31,7 @@ export default function VentureDetail() {
       : 'This venture does not exist.',
     canonicalUrl: venture ? `https://www.shamshabadrealestate.in/ventures/${venture.slug}` : undefined,
     keywords: venture
-      ? `${venture.name}, plots in ${venture.location}, ${venture.approval} plots Shamshabad, open plots for sale in Shamshabad`
+      ? `${venture.name}, ${venture.name} layout, plots in ${venture.location}, ${venture.approval} plots Shamshabad, open plots for sale in Shamshabad`
       : undefined,
     ogImage: venture ? `https://www.shamshabadrealestate.in${venture.image}` : undefined,
   });

@@ -120,7 +120,7 @@ export const ventures: Venture[] = [
     ],
     tagline: 'Grand-scale living in the heart of the Shamshabad corridor',
     about: [
-      'Grand Ville is an HMDA-approved premium plotted development in Gandiguda, offering generous plot sizes and grand infrastructure befitting its name. Wide 40-foot roads, a commanding entrance gateway and a sprawling central clubhouse make Grand Ville one of the most ambitious layouts in the Shamshabad belt.',
+      'Grand Ville is an HMDA-approved premium plotted layout in Gandiguda, Shamshabad, offering generous plot sizes and grand infrastructure befitting its name. Wide 40-foot roads, a commanding entrance gateway and a sprawling central clubhouse make the Grand Ville layout one of the most ambitious residential developments in the Shamshabad belt.',
       'With 150 plots laid out across a gently sloping terrain, the development enjoys natural elevation and excellent drainage. Presented by Shamshabad Real Estate, its location between Shamshabad and Maheshwaram places it equidistant from the airport and the upcoming Pharma City corridor.',
     ],
     highlights: [
@@ -141,6 +141,12 @@ export const ventures: Venture[] = [
       '10 min to ORR Shamshabad exit',
       '15 min to Maheshwaram',
       '25 min to Pharma City (upcoming)',
+    ],
+    relatedLinks: [
+      {
+        label: 'Compare with Amity Park (Cherlaguda, Shamshabad)',
+        to: '/ventures/amity-park',
+      },
     ],
   },
   {
