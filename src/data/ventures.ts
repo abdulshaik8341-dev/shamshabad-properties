@@ -363,7 +363,7 @@ export const ventures: Venture[] = [
     slug: 'green-city',
     name: 'Green City Paradise',
     location: 'Gandiguda, Shamshabad',
-    approval: 'HMDA Approved',
+    approval: 'Clear Title Layout',
     totalPlots: '220 Plots',
     plotSizes: '150 - 350 sq. yds',
     status: 'Open for Booking',
@@ -374,14 +374,14 @@ export const ventures: Venture[] = [
     ],
     tagline: 'A sustainable, eco-conscious gated community',
     about: [
-      'Green City Paradise is an HMDA-approved eco-conscious gated community in Gandiguda, Shamshabad, built around sustainability principles that go beyond conventional layouts. Solar street lighting, rainwater harvesting at scale, organic waste composting and extensive native-plant landscaping make it one of the greenest developments in the Shamshabad corridor.',
-      'With 220 plots spread across a well-planned grid, Green City Paradise (also searched as Green City Shamshabad) offers a balance of scale and sustainability. Its location in Gandiguda near the ORR Shamshabad exit provides fast access to the airport, Financial District and the IT corridor while keeping residents in a green, low-emission environment.',
+      'Green City Paradise is an eco-conscious gated residential community in Gandiguda, Shamshabad, built around sustainability principles that go beyond conventional layouts. Solar street lighting, rainwater harvesting at scale, organic waste composting and extensive native-plant landscaping make it one of the greenest developments in the Shamshabad corridor.',
+      'With 220 plots spread across a well-planned grid, Green City Paradise — widely searched as Green City Shamshabad, Green City Mega Township Shamshabad, Gandiguda Shamshabad Green City Mega Township, and Green City Mega Township Gandiguda Shamshabad — offers a balance of scale and greenery. Its location in Gandiguda near the ORR Shamshabad exit provides fast access to the airport, Financial District and the IT corridor while keeping residents in a green, low-emission environment.',
     ],
     highlights: [
       'Eco-conscious, sustainability-first design',
       'Solar street lighting & rainwater harvesting at scale',
       'Native-plant landscaping throughout',
-      '220-plot HMDA-approved layout',
+      '220-plot gated residential layout',
     ],
     amenities: [
       'Rainwater harvesting pits at every block',
@@ -399,7 +399,7 @@ export const ventures: Venture[] = [
       '20 min to Tukkuguda',
     ],
     seoKeywords:
-      'Green City Paradise, Green City Paradise Gandiguda, Green City Shamshabad, Green City plots, Green City Shamshabad plots for sale, HMDA Approved plots Gandiguda',
+      'Green City Paradise, Green City Shamshabad, Green City Mega Township Shamshabad, Gandiguda Shamshabad Green City Mega Township, Green City Mega Township Gandiguda Shamshabad, Green City Paradise Gandiguda, Green City plots',
   },
   {
     slug: 'gpr-millinium-medows',

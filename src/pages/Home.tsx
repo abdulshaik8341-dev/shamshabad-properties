@@ -133,7 +133,7 @@ const homeFaqs = [
   },
   {
     q: 'Are your ventures HMDA or DTCP approved?',
-    a: 'Yes. Every venture in our 11-project portfolio carries either HMDA or DTCP layout approval, such as Moghul Gardens, Grand Ville, Park City, Green City, and Indica Homes (HMDA), as well as Amity Park, GPR Millinium Medows, and RK Township (DTCP).',
+    a: 'Yes. Every venture in our 11-project portfolio carries layout approval or clear title verification, such as Moghul Gardens, Grand Ville, Park City, and Indica Homes (HMDA), as well as Amity Park, GPR Millinium Medows, and RK Township (DTCP).',
   },
   {
     q: 'How can I verify plot documents before buying in Shamshabad?',
