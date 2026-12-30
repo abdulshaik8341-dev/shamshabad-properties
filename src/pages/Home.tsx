@@ -150,7 +150,7 @@ export default function Home() {
     title: `Plots for Sale in Shamshabad, Hyderabad | HMDA & DTCP Open Plots`,
     description: `Buy HMDA & DTCP approved open plots for sale in Shamshabad, Hyderabad. Explore 11 gated ventures near RGIA Airport, ORR & Pharma City with clear titles and best land rates.`,
     canonicalUrl: `https://www.shamshabadrealestate.in/`,
-    keywords: `plots for sale in Shamshabad, open plots in Shamshabad, HMDA plots Shamshabad, DTCP plots Shamshabad, Shamshabad land rates, villa plots Hyderabad`,
+    keywords: `plots for sale in Shamshabad, open plots in Shamshabad, property for sale in Shamshabad, properties for sale in Shamshabad, commercial property for sale in Shamshabad, HMDA plots Shamshabad, DTCP plots Shamshabad, Shamshabad land rates`,
     ogImage: `https://www.shamshabadrealestate.in/park-city-1.jpg`,
   });
 
@@ -306,11 +306,13 @@ export default function Home() {
                   Kandukur and nearby developing areas.
                 </p>
                 <p className="mt-4 text-ink-mid leading-relaxed">
-                  We specialise in buying and selling residential plots, HMDA &
-                  DTCP approved layouts, open plots, resale plots and
-                  investment properties. Whether you're a first-time buyer or
-                  an experienced investor, our team is committed to helping
-                  you find the right property at the right price.
+                  We specialise in property for sale in Shamshabad — including
+                  HMDA &amp; DTCP approved residential layouts, open plots, resale
+                  plots, and commercial property for sale in Shamshabad near
+                  major highway and airport corridors. Whether you're a
+                  first-time buyer or an experienced investor comparing
+                  properties for sale in Shamshabad, our team is committed to
+                  helping you find the right property at the right price.
                 </p>
                 <Link to="/about" className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-gold hover:gap-3 transition-all">
                   Learn More About Us
