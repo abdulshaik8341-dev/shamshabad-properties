@@ -163,6 +163,21 @@ export default function VentureDetail() {
                   </p>
                 ))}
 
+                {venture.relatedLinks && venture.relatedLinks.length > 0 && (
+                  <div className="mt-6 flex flex-wrap gap-4">
+                    {venture.relatedLinks.map((link) => (
+                      <Link
+                        key={link.to}
+                        to={link.to}
+                        className="inline-flex items-center gap-1.5 text-sm font-semibold text-gold hover:text-emerald underline underline-offset-4 transition-colors"
+                      >
+                        {link.label}
+                        <ArrowRight className="h-3.5 w-3.5" />
+                      </Link>
+                    ))}
+                  </div>
+                )}
+
                 <div className="mt-8 rounded-2xl bg-cream p-6">
                   <h3 className="font-serif text-lg font-bold text-emerald mb-4">
                     Key Highlights
