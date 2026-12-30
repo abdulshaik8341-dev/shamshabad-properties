@@ -361,21 +361,21 @@ export const ventures: Venture[] = [
   },
   {
     slug: 'green-city',
-    name: 'Green City',
-    location: 'Jukal, Shamshabad',
+    name: 'Green City Paradise',
+    location: 'Gandiguda, Shamshabad',
     approval: 'HMDA Approved',
     totalPlots: '220 Plots',
     plotSizes: '150 - 350 sq. yds',
     status: 'Open for Booking',
     image: '/green-city-1.jpg',
     gallery: [
-      '/green-city-2.jpg',
       '/green-city-1.jpg',
+      '/green-city-2.jpg',
     ],
     tagline: 'A sustainable, eco-conscious gated community',
     about: [
-      'Green City is an HMDA-approved eco-conscious gated community in Jukal, built around sustainability principles that go beyond conventional layouts. Solar street lighting, rainwater harvesting at scale, organic waste composting and extensive native-plant landscaping make it one of the greenest developments in the Shamshabad corridor.',
-      'With 220 plots spread across a well-planned grid, Green City offers a balance of scale and sustainability. Its location near the ORR Jukal exit provides fast access to the airport, Financial District and the IT corridor while keeping residents in a green, low-emission environment.',
+      'Green City Paradise is an HMDA-approved eco-conscious gated community in Gandiguda, Shamshabad, built around sustainability principles that go beyond conventional layouts. Solar street lighting, rainwater harvesting at scale, organic waste composting and extensive native-plant landscaping make it one of the greenest developments in the Shamshabad corridor.',
+      'With 220 plots spread across a well-planned grid, Green City Paradise (also searched as Green City Shamshabad) offers a balance of scale and sustainability. Its location in Gandiguda near the ORR Shamshabad exit provides fast access to the airport, Financial District and the IT corridor while keeping residents in a green, low-emission environment.',
     ],
     highlights: [
       'Eco-conscious, sustainability-first design',
@@ -394,10 +394,12 @@ export const ventures: Venture[] = [
     ],
     locationAdvantages: [
       '15 min to RGIA Airport',
-      '5 min to ORR Jukal exit',
+      '10 min to ORR Shamshabad exit',
       '15 min to Financial District via ORR',
       '20 min to Tukkuguda',
     ],
+    seoKeywords:
+      'Green City Paradise, Green City Paradise Gandiguda, Green City Shamshabad, Green City plots, Green City Shamshabad plots for sale, HMDA Approved plots Gandiguda',
   },
   {
     slug: 'gpr-millinium-medows',
