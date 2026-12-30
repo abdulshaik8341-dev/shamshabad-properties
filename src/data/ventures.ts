@@ -14,6 +14,7 @@ export interface Venture {
   amenities: string[];
   locationAdvantages: string[];
   relatedLinks?: { label: string; to: string }[];
+  seoKeywords?: string;
 }
 
 export const ventures: Venture[] = [
@@ -120,8 +121,8 @@ export const ventures: Venture[] = [
     ],
     tagline: 'Grand-scale living in the heart of the Shamshabad corridor',
     about: [
-      'Grand Ville is an HMDA-approved premium plotted layout in Gandiguda, Shamshabad, offering generous plot sizes and grand infrastructure befitting its name. Wide 40-foot roads, a commanding entrance gateway and a sprawling central clubhouse make the Grand Ville layout one of the most ambitious residential developments in the Shamshabad belt.',
-      'With 150 plots laid out across a gently sloping terrain, the development enjoys natural elevation and excellent drainage. Presented by Shamshabad Real Estate, its location between Shamshabad and Maheshwaram places it equidistant from the airport and the upcoming Pharma City corridor.',
+      'Grand Ville Shamshabad is an HMDA-approved premium plotted layout in Gandiguda, Shamshabad, offering generous plot sizes and grand infrastructure befitting its name. Wide 40-foot roads, a commanding entrance gateway and a sprawling central clubhouse make the Grand Ville layout a standout choice in Grand Ville real estate across the Shamshabad belt.',
+      'With 150 plots laid out across a gently sloping terrain, the development enjoys natural elevation and excellent drainage. Presented by Shamshabad Real Estate, its location near Thondapalli, Shamshabad, and Maheshwaram places it equidistant from the airport and the upcoming Pharma City corridor. Homebuyers searching for Grand Ville Shamshabad or Maxima Grand Ville Shamshabad can review verified plot details, layout highlights, and Grand Ville Shamshabad photos right on this page.',
     ],
     highlights: [
       '40-foot wide internal roads',
@@ -148,6 +149,8 @@ export const ventures: Venture[] = [
         to: '/ventures/amity-park',
       },
     ],
+    seoKeywords:
+      'Grand Ville, Grand Ville real estate, Grand Ville Shamshabad, Grand Ville layout, Thondapalli Grand Ville Shamshabad, Maxima Grand Ville Shamshabad, Grand Ville Shamshabad photos, HMDA Approved plots Shamshabad',
   },
   {
     slug: 'park-city',

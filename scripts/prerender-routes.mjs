@@ -233,7 +233,9 @@ for (const v of ventures) {
     route: `/ventures/${v.slug}`,
     title: `${v.name} | ${v.approval} Plots in ${v.location} | Shamshabad Real Estate`,
     description: `${v.name} in ${v.location} — ${v.approval} residential open plots (${v.plotSizes}, ${v.totalPlots}). ${v.tagline}.`,
-    keywords: `${v.name}, plots in ${v.location}, ${v.approval} plots Shamshabad, open plots for sale in Shamshabad`,
+    keywords:
+      v.seoKeywords ||
+      `${v.name}, ${v.name} layout, plots in ${v.location}, ${v.approval} plots Shamshabad, open plots for sale in Shamshabad`,
     ogImage: v.image,
     bodyHtml: `${navHtml}
       <main>

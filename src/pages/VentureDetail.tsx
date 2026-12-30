@@ -31,7 +31,8 @@ export default function VentureDetail() {
       : 'This venture does not exist.',
     canonicalUrl: venture ? `https://www.shamshabadrealestate.in/ventures/${venture.slug}` : undefined,
     keywords: venture
-      ? `${venture.name}, ${venture.name} layout, plots in ${venture.location}, ${venture.approval} plots Shamshabad, open plots for sale in Shamshabad`
+      ? venture.seoKeywords ||
+        `${venture.name}, ${venture.name} layout, plots in ${venture.location}, ${venture.approval} plots Shamshabad, open plots for sale in Shamshabad`
       : undefined,
     ogImage: venture ? `https://www.shamshabadrealestate.in${venture.image}` : undefined,
   });
@@ -198,6 +199,9 @@ export default function VentureDetail() {
               <div
                 className="flex flex-col gap-4"
               >
+                <h3 className="font-serif text-lg font-bold text-emerald">
+                  {venture.name} Shamshabad Photos &amp; Layout Gallery
+                </h3>
                 <div className="relative rounded-3xl overflow-hidden shadow-2xl group ring-1 ring-emerald/5 bg-cream">
                   <img loading="lazy"
                     src={venture.gallery[activeImage]}
