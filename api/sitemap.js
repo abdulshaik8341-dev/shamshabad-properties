@@ -38,7 +38,7 @@ async function fetchSanityPosts() {
   const query = encodeURIComponent(
     '*[_type == "post" && defined(slug.current)] | order(coalesce(publishedAt, _createdAt) desc) { "slug": slug.current, "lastmod": coalesce(_updatedAt, publishedAt, _createdAt) }',
   );
-  const url = `https://${SANITY_PROJECT_ID}.apicdn.sanity.io/v2024-01-01/data/query/${SANITY_DATASET}?query=${query}`;
+  const url = `https://${SANITY_PROJECT_ID}.api.sanity.io/v2024-01-01/data/query/${SANITY_DATASET}?query=${query}`;
 
   try {
     const response = await fetch(url);
@@ -75,7 +75,7 @@ export default async function handler(req, res) {
           ? `\n    <lastmod>${escapeXml(new Date(p.lastmod).toISOString().split('T')[0])}</lastmod>`
           : '';
         return `  <url>
-    <loc>${BASE_URL}/blog/${escapeXml(p.slug)}</loc>${lastmodTag}
+    <loc>${BASE_URL}/blog/${escapeXml(encodeURIComponent(p.slug))}</loc>${lastmodTag}
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>`;
@@ -88,6 +88,6 @@ ${urls.join('\n')}
 </urlset>`;
 
   res.setHeader('Content-Type', 'application/xml; charset=utf-8');
-  res.setHeader('Cache-Control', 'public, s-maxage=300, stale-while-revalidate=600');
+  res.setHeader('Cache-Control', 'public, s-maxage=60, stale-while-revalidate=60');
   res.status(200).send(xml);
 }
